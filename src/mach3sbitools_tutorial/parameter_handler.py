@@ -1,0 +1,9 @@
+
+class ParameterHandler:
+    def __init__(self, parameter_config):
+        ...
+    def set_parameters(self):
+        ...
+
+    def get_covariance(self):
+        ...
